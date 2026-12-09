@@ -13,13 +13,11 @@ Welcome to ocg-rulebook's documentation!
 前言
 ======
 
-.. sidebar:: 以前的完全规则书翻译 by warsier
-
-   | 2017新大师规则完全规则书→\ `gitbook <https://warsier.gitbooks.io/new_master_rule>`__
-   | 2014大师规则3完全规则书→\ `gitbook <https://warsier.gitbooks.io/yugioh_master_rule_3/content/>`__
-
 | 这里是游戏王OCG完全规则书2020的中文翻译。
 | 相比以前的完全规则书，没有变动的内容沿用了之前的译者\ `@warsier <https://tieba.baidu.com/home/main?un=787012293>`__ 的翻译，已获得许可，在此表示感谢。
+| 之前的完全规则书（2017年的新大师规则、2014年的大师规则3）译本发布在 GitBook 上。由于 GitBook 已经停止旧版托管，现在已经无法打开。
+| 作为备份，可以点击页面右下角的浮动按钮，在版本列表里切换到 2017 或 2014 即可查看。
+
 | 原文中不准确的内容会有标注。此外原文部分内容不够详细，可以参考\ `ocg rule <https://ocg-rule.readthedocs.io>`__\ 的相关部分。
 | 对某些内容有疑问或发现内容有错误，都可以通过下方的\ 联系方式_\ 联系我。
 | 其他参考\ `ocg rule <https://ocg-rule.readthedocs.io>`__\ 的前言部分，不再复述。
