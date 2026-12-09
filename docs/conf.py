@@ -86,7 +86,7 @@ pygments_style = None
 
 html_theme = 'furo'
 html_logo = "_static/logo.webp"
-html_title = "OCG RuleBook 2017"
+html_title = "新大师规则（2017）"
 html_permalinks_icon = "¶"
 
 html_theme_options = {
