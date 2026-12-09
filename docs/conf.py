@@ -25,7 +25,7 @@ copyright = f'2018-{(datetime.datetime.now() + datetime.timedelta(hours=8)).strf
 author = '碎冰'
 
 # The short X.Y version
-version = '2020.4'
+version = '2017.3'
 # The full version, including alpha/beta/rc tags
 release = ''
 
@@ -39,7 +39,7 @@ release = ''
 # Add any Sphinx extension module names here, as strings. They can be
 # extensions coming with Sphinx (named 'sphinx.ext.*') or your custom
 # ones.
-extensions = []
+extensions = ['myst_parser']
 
 # Add any paths that contain templates here, relative to this directory.
 templates_path = ['_templates']
@@ -48,7 +48,10 @@ templates_path = ['_templates']
 # You can specify multiple suffix as a list of string:
 #
 # source_suffix = ['.rst', '.md']
-source_suffix = '.rst'
+source_suffix = {
+    '.rst': 'sphinx',
+    '.md': 'markdown',
+}
 
 # The master toctree document.
 master_doc = 'index'
@@ -63,7 +66,12 @@ language = 'zh_CN'
 # List of patterns, relative to source directory, that match files and
 # directories to ignore when looking for source files.
 # This pattern also affects html.static_path and html_extra_path.
-exclude_patterns = []
+exclude_patterns = [
+    'SUMMARY.md', '_book',
+    '01.md', '011.md', '012.md', '013.md', '014.md',
+    '02.md', '021.md', '022.md', '023.md',
+    '03.md', '04.md', '041.md',
+]
 
 # The name of the Pygments (syntax highlighting) style to use.
 pygments_style = None
@@ -78,7 +86,7 @@ pygments_style = None
 
 html_theme = 'furo'
 html_logo = "_static/logo.webp"
-html_title = "OCG RuleBook"
+html_title = "OCG RuleBook 2017"
 html_permalinks_icon = "¶"
 
 html_theme_options = {
@@ -177,7 +185,7 @@ latex_elements = {
 # (source start file, target name, title,
 #  author, documentclass [howto, manual, or own class]).
 latex_documents = [
-    ('pdf_index', 'ocg-rulebook.tex', 'ocg-rulebook Documentation',
+    ('index', 'ocg-rulebook.tex', 'ocg-rulebook Documentation',
      '碎冰', 'manual'),
 ]
 
